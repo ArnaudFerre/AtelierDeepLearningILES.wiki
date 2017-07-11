@@ -9,25 +9,25 @@ your Python projects without the need to be root or to install packages system-w
 
 To install it, follow these steps:
 
-1. Download the miniconda installation script, for instance at the root of your home directory
+1. **Download the miniconda installation script**, for instance at the root of your home directory
 ```bash
 cd ~
 wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
 
-2. Install miniconda
+2. **Install miniconda**
 ```bash
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-3. (Optional) miniconda should have proposed you to add an extra line to your `.bashrc` file . If it is not the case or 
-if you use another shell (e.g. zsh), add the following line to your `.rc` file.
+3. (Optional) Miniconda should have proposed you to add an extra line to your `.bashrc` file . If it is not the case or 
+if you use another shell (e.g. zsh), **add the following line to your `.rc` file**
 ```bash
-export PATH=/home/tourille/miniconda3/bin:$PATH
+export PATH=/home/${USER}/miniconda3/bin:$PATH
 ```
 
-4. That's it, now you can create virtual environments on the fly. After having reloaded your terminal (close and open again),
-follow these instruction to create one environment for the workshop:
+4. That's it! You can now create virtual environments on the fly. After having reloaded your terminal (close and open again),
+follow these instruction to **create one environment for the workshop**:
 ```bash
 $ conda create --name DP01 python
 Fetching package metadata .........
