@@ -11,13 +11,13 @@ To install it, follow these steps:
 
 1. **Download the miniconda installation script**, for instance at the root of your home directory
 ```bash
-cd ~
-wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
+$ cd ~
+$ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
 
 2. **Install miniconda**
 ```bash
-bash Miniconda3-latest-Linux-x86_64.sh
+$ bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
 3. (Optional) Miniconda should have proposed you to add an extra line to your `.bashrc` file . If it is not the case or 
