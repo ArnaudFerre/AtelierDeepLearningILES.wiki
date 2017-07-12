@@ -27,7 +27,7 @@ export PATH=/home/${USER}/miniconda3/bin:$PATH
 ```
 
 4. That's it! You can now create virtual environments on the fly. After having reloaded your terminal (close and open again),
-follow these instruction to **create one environment for the workshop**:
+follow these instructions to **create one environment for the workshop**:
 ```bash
 $ conda create --name DP01 python
 Fetching package metadata .........
